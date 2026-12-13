@@ -1,46 +1,5 @@
 [
   {
-    "id": "my-workout-app",
-    "name": "My Workout App",
-    "category": "Aplicación web · PWA",
-    "link": [
-      "https://github.com/Leracius/GYM-APP",
-      "https://mygymapp-chi.vercel.app/"
-    ],
-    "img": "/my-workout-app.png",
-    "tools": ["Next.js", "React", "TypeScript", "Tailwind CSS", "PWA"],
-    "desc": "Un registro de entrenamiento que podés llevar al gimnasio: rutinas, series e historial en una misma aplicación.",
-    "details": [
-      {
-        "title": "Entrenamientos a tu medida",
-        "description": "Sesiones libres o desde rutinas guardadas, con registro de series y temporizador de descanso."
-      },
-      {
-        "title": "Tu historial, organizado",
-        "description": "Calendario para consultar y editar las sesiones. Los datos se guardan en el navegador, sin crear una cuenta."
-      },
-      {
-        "title": "Ejercicios e instalación",
-        "description": "Bibliotecas de wger y GymFit mediante rutas API de Next.js y una PWA pensada para el acceso desde el móvil."
-      }
-    ],
-    "visualCaption": "My Workout App · Entrenamiento y rutinas",
-    "caseStudy": [
-      {
-        "title": "El problema",
-        "description": "Anotar ejercicios, pesos y sesiones en lugares separados hace más difícil consultar lo que entrenaste."
-      },
-      {
-        "title": "Mi implementación",
-        "description": "Construí sesiones libres y rutinas reutilizables, registro de series y descansos, y un calendario para consultar y editar el historial."
-      },
-      {
-        "title": "Una decisión clave",
-        "description": "Guardé los entrenamientos en el navegador para empezar sin cuenta y añadí instalación como PWA. El historial queda en ese dispositivo; las bibliotecas de ejercicios consultan APIs externas."
-      }
-    ]
-  },
-  {
     "id": "mi-kiosco",
     "name": "Mi Kiosco",
     "figmaUrl": "https://www.figma.com/design/iwsSx3XchUbCuJBBrCzjOZ/mi-kiosco",
@@ -104,6 +63,71 @@
     ]
   },
   {
+    "id": "muro-libre",
+    "name": "Muro Libre",
+    "category": "Comunidad web · Pruebas E2E",
+    "link": [
+      "https://github.com/Leracius/muro-libre",
+      "https://fake-tw-app.vercel.app/"
+    ],
+    "img": "/muro-libre.png",
+    "tools": [
+      "React",
+      "Vite",
+      "Playwright",
+      "GitHub Actions",
+      "Vercel"
+    ],
+    "desc": "Un muro para escribir con un alias y reaccionar a publicaciones, con una interfaz brutalista y pruebas de navegador.",
+    "visualCaption": "Muro Libre · Formulario y publicaciones",
+    "caseStudy": [
+      {
+        "title": "El problema",
+        "description": "Compartir una publicación corta sin tener que crear una cuenta."
+      },
+      {
+        "title": "Mi implementación",
+        "description": "Construí el formulario, el feed y las reacciones. Playwright cubre persistencia, teclado, móvil y errores de la API."
+      },
+      {
+        "title": "Una decisión clave",
+        "description": "La demo conserva los cambios en el navegador. El cliente también admite una API con persistencia compartida y recuperación ante errores."
+      }
+    ]
+  },
+  {
+    "id": "electro",
+    "name": "Electro",
+    "category": "E-commerce · Asistente de compras",
+    "link": [
+      "https://github.com/Leracius/ecomerce-template",
+      "https://electro.astroform.online/"
+    ],
+    "img": "/electro.jpg",
+    "tools": [
+      "TypeScript",
+      "Next.js",
+      "Gemini",
+      "Playwright"
+    ],
+    "desc": "Demo de una tienda de tecnología con catálogo, búsqueda, favoritos, carrito y un asistente de compras.",
+    "visualCaption": "Electro · Tienda de tecnología",
+    "caseStudy": [
+      {
+        "title": "El problema",
+        "description": "Explorar y comparar productos tecnológicos sin perder el carrito ni los favoritos durante el recorrido."
+      },
+      {
+        "title": "Mi implementación",
+        "description": "Construí el recorrido de catálogo a carrito y añadí un asistente de compras con Gemini."
+      },
+      {
+        "title": "Una decisión clave",
+        "description": "La demo permite recorrer el catálogo y probar el carrito como experiencia de compra de ejemplo."
+      }
+    ]
+  },
+  {
     "id": "glb-viewer-pro",
     "name": "GLB Viewer Pro",
     "category": "Visualización 3D · WebGL",
@@ -142,6 +166,47 @@
       {
         "title": "Una decisión clave",
         "description": "Los archivos locales se abren en memoria mediante URLs de objeto, sin subirlos a un servidor. El centrado y el escalado automáticos permiten revisar modelos de distintos tamaños; en móvil, los controles se adaptan a un panel inferior táctil."
+      }
+    ]
+  },
+  {
+    "id": "my-workout-app",
+    "name": "My Workout App",
+    "category": "Aplicación web · PWA",
+    "link": [
+      "https://github.com/Leracius/GYM-APP",
+      "https://mygymapp-chi.vercel.app/"
+    ],
+    "img": "/my-workout-app.png",
+    "tools": ["Next.js", "React", "TypeScript", "Tailwind CSS", "PWA"],
+    "desc": "Un registro de entrenamiento que podés llevar al gimnasio: rutinas, series e historial en una misma aplicación.",
+    "details": [
+      {
+        "title": "Entrenamientos a tu medida",
+        "description": "Sesiones libres o desde rutinas guardadas, con registro de series y temporizador de descanso."
+      },
+      {
+        "title": "Tu historial, organizado",
+        "description": "Calendario para consultar y editar las sesiones. Los datos se guardan en el navegador, sin crear una cuenta."
+      },
+      {
+        "title": "Ejercicios e instalación",
+        "description": "Bibliotecas de wger y GymFit mediante rutas API de Next.js y una PWA pensada para el acceso desde el móvil."
+      }
+    ],
+    "visualCaption": "My Workout App · Entrenamiento y rutinas",
+    "caseStudy": [
+      {
+        "title": "El problema",
+        "description": "Anotar ejercicios, pesos y sesiones en lugares separados hace más difícil consultar lo que entrenaste."
+      },
+      {
+        "title": "Mi implementación",
+        "description": "Construí sesiones libres y rutinas reutilizables, registro de series y descansos, y un calendario para consultar y editar el historial."
+      },
+      {
+        "title": "Una decisión clave",
+        "description": "Guardé los entrenamientos en el navegador para empezar sin cuenta y añadí instalación como PWA. El historial queda en ese dispositivo; las bibliotecas de ejercicios consultan APIs externas."
       }
     ]
   },

@@ -17,16 +17,6 @@ La interfaz tiene un diseño adaptable a escritorio y móvil, navegación por se
 
 ## Proyectos destacados
 
-### My Workout App
-
-Aplicación web para registrar entrenamientos de fuerza, crear rutinas y consultar sesiones desde un calendario. Incluye registro de series, pesos y repeticiones, temporizador de descanso y bibliotecas de ejercicios. Los datos de entrenamiento se guardan localmente en el navegador.
-
-![Pantalla de inicio de My Workout App](public/my-workout-app.png)
-
-**Tecnologías del proyecto:** Next.js · React · TypeScript · Tailwind CSS · PWA
-
-[Probar My Workout App](https://mygymapp-chi.vercel.app/) · [Ver repositorio](https://github.com/Leracius/GYM-APP)
-
 ### Mi Kiosco
 
 Aplicación de consulta de precios y administración de productos con búsqueda, filtros y escaneo de códigos EAN-13, EAN-8 y UPC-A. El catálogo se almacena en PostgreSQL mediante Supabase; la administración requiere Supabase Auth y permisos controlados por RLS.
@@ -37,6 +27,22 @@ Aplicación de consulta de precios y administración de productos con búsqueda,
 
 [Probar Mi Kiosco](https://mi-kiosco-nine.vercel.app/) · [Ver repositorio](https://github.com/Leracius/mi-kiosco) · [Ver diseño en Figma](https://www.figma.com/design/iwsSx3XchUbCuJBBrCzjOZ/mi-kiosco)
 
+### Muro Libre
+
+Muro de publicaciones con alias y reacciones. La demo guarda datos en el navegador. El repo documenta su auditoría de seguridad e incluye una suite de Playwright.
+
+![Formulario y publicaciones de Muro Libre](public/muro-libre.png)
+
+[Probar Muro Libre](https://fake-tw-app.vercel.app/) · [Ver repositorio](https://github.com/Leracius/muro-libre)
+
+### Electro
+
+Demo de tienda de tecnología con búsqueda, favoritos, carrito y un asistente de compras integrado con Gemini.
+
+![Tienda de tecnología Electro](public/electro.jpg)
+
+[Probar Electro](https://electro.astroform.online/) · [Ver repositorio](https://github.com/Leracius/ecomerce-template)
+
 ### GLB Viewer Pro
 
 Visor e inspector 3D para modelos GLB y glTF. Incluye carga local por arrastrar y soltar, modelos de muestra, cámara orbital, controles de animación, wireframe, presets de iluminación e información técnica de la geometría. Los archivos locales se procesan en memoria, sin subirlos a un servidor.
@@ -46,6 +52,18 @@ Visor e inspector 3D para modelos GLB y glTF. Incluye carga local por arrastrar 
 **Tecnologías:** Three.js · React Three Fiber · React · TypeScript · Drei · Tailwind CSS · Vite · WebGL · React Router · Lucide React · React Compiler · Babel · ESLint · Vercel.
 
 [Probar GLB Viewer Pro](https://glb-viewer-wheat.vercel.app/) · [Ver repositorio](https://github.com/Leracius/GLB-viewer)
+
+## Otros proyectos
+
+### My Workout App
+
+Aplicación web para registrar entrenamientos de fuerza, crear rutinas y consultar sesiones desde un calendario. Incluye registro de series, pesos y repeticiones, temporizador de descanso y bibliotecas de ejercicios. Los datos de entrenamiento se guardan localmente en el navegador.
+
+![Pantalla de inicio de My Workout App](public/my-workout-app.png)
+
+**Tecnologías del proyecto:** Next.js · React · TypeScript · Tailwind CSS · PWA
+
+[Probar My Workout App](https://mygymapp-chi.vercel.app/) · [Ver repositorio](https://github.com/Leracius/GYM-APP)
 
 ### Marvel Comics Explorer
 
