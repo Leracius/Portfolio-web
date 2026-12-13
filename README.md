@@ -41,7 +41,7 @@ Demo de tienda de tecnología con búsqueda, favoritos, carrito y un asistente d
 
 ![Tienda de tecnología Electro](public/electro.jpg)
 
-[Probar Electro](https://electro.astroform.online/) · [Ver repositorio](https://github.com/Leracius/ecomerce-template)
+[Probar Electro](https://electro.astroform.online/) · [Ver repositorio](https://github.com/Leracius/electro-store-demo)
 
 ### GLB Viewer Pro
 
